@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.stremiohub" name="Stremio Hub" version="1.0.0" provider-name="Stremio Hub">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" start="startup"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Play stream links from your Stremio addons inside Kodi.</summary>
+        <summary lang="de_DE">Streame Links aus deinen Stremio-Addons in Kodi.</summary>
+        <description lang="en_GB">Stremio Hub lets you add multiple Stremio addon manifest URLs and browse their catalogs directly in Kodi. Pick a movie or series episode and every matching link from all of your addons is listed together, shown exactly as each addon presents it, with optional filtering by quality (up to 4K), codec (H.264 / H.265 / AV1), HDR / Dolby Vision, audio, size, seeders and cached status. Addons are refreshed automatically every time Kodi starts, and a built-in search finds movies and series across all catalogs.</description>
+        <description lang="de_DE">Stremio Hub erlaubt es, mehrere Stremio-Addon-Manifest-URLs hinzuzufuegen und deren Kataloge direkt in Kodi zu durchsuchen. Waehle einen Film oder eine Serienfolge und alle passenden Links aus allen Addons werden zusammen mit Filtern nach Qualitaet, Codec, HDR, Groesse und Seedern angezeigt. Addons werden bei jedem Kodi-Start automatisch aktualisiert.</description>
+        <disclaimer lang="en_GB">This addon does not host or provide any content. It only connects to third-party Stremio addons that you configure yourself. You are responsible for what you add and stream.</disclaimer>
+        <platform>all</platform>
+        <license>MIT</license>
+        <source>https://example.com/stremiohub</source>
+        <news>1.0.0 - First release: multi-addon catalog browsing, unified stream listing with filters, search, and startup refresh.</news>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
