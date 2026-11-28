@@ -16,17 +16,33 @@ the add-on can be installed and updated from a link.
    (or open <https://brzina1312.github.io/stremiohub-kodi/>).
 2. In Kodi: **Add-ons -> Install from zip file** -> pick the downloaded zip.
    If asked, enable **Settings -> System -> Add-ons -> Unknown sources**.
-3. **Add-ons -> Install from repository -> Stremio Hub Repository ->
+3. **Restart Kodi once.** Kodi only refreshes repository contents on start-up,
+   so a freshly installed repository can still say "could not connect to
+   repository" until the next start.
+4. **Add-ons -> Install from repository -> Stremio Hub Repository ->
    Video add-ons -> Stremio Hub -> Install**.
 
 After this, Kodi keeps the add-on updated from this repository.
 
-### Option B - via a file source (manual updates)
+### Option B - via a file source (no manual download; good for LibreELEC/TV)
 
 1. **Settings -> File manager -> Add source** and enter
    `https://brzina1312.github.io/stremiohub-kodi/`.
-2. **Add-ons -> Install from zip file ->** that source -> install the
-   `repository.stremiohub-*.zip`, then use **Install from repository**.
+2. **Add-ons -> Install from zip file ->** that source -> choose
+   `repository.stremiohub-1.0.0.zip` (the *repository*, not the add-on zip).
+3. **Restart Kodi** (see note above), then use **Install from repository**.
+
+### If the repository still says "could not connect to repository"
+
+- **Add-ons -> My add-ons -> All -> Stremio Hub Repository** -> context menu
+  (press `C` / long-press) -> **Check for updates**, or Disable then Enable it.
+- Make sure the device date & time are correct (a wrong clock makes HTTPS fail).
+- Confirm the device can reach <https://brzina1312.github.io/stremiohub-kodi/addons.xml>
+  in a browser.
+- As a fallback that skips the repository entirely, install the add-on zip
+  directly: download
+  <https://brzina1312.github.io/stremiohub-kodi/plugin.video.stremiohub-1.0.0.zip>
+  and use **Install from zip file** on it. (You then update it manually.)
 
 ## Build
 

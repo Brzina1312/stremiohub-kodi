@@ -15,19 +15,25 @@
 </head>
 <body>
 <h1>Stremio Hub - Kodi repository</h1>
-<p>Install the add-on in Kodi 19 or newer.</p>
+<p>Install the add-on in Kodi 19 or newer (Windows, LibreELEC, Raspberry&nbsp;Pi, Android&nbsp;TV, ...).</p>
 
 <div class="box">
-<h2>1. Install the repository (one time)</h2>
+<h2>Step 1 - install the repository (one time)</h2>
 <ol>
-  <li>Download the repository zip: <a href="repository.stremiohub-1.0.0.zip">repository.stremiohub-1.0.0.zip</a></li>
-  <li>In Kodi: <b>Add-ons &rarr; Install from zip file</b> and pick the downloaded file.</li>
-  <li class="muted">If prompted, enable <b>Settings &rarr; System &rarr; Add-ons &rarr; Unknown sources</b>.</li>
+  <li>In Kodi: <b>Settings &rarr; File manager &rarr; Add source</b> and enter<br>
+      <code>https://brzina1312.github.io/stremiohub-kodi/</code></li>
+  <li><b>Add-ons &rarr; Install from zip file</b> &rarr; pick that source &rarr; select
+      <code>repository.stremiohub-1.0.0.zip</code>.</li>
+  <li class="muted">If prompted, enable <b>Settings &rarr; System &rarr; Add-ons &rarr;
+      Unknown sources</b>.</li>
+  <li class="muted"><b>Restart Kodi once.</b> Kodi fetches repository contents on start-up;
+      until the first restart an installed repository can still report
+      &ldquo;could not connect to repository&rdquo;.</li>
 </ol>
 </div>
 
 <div class="box">
-<h2>2. Install Stremio Hub</h2>
+<h2>Step 2 - install Stremio Hub</h2>
 <ol>
   <li><b>Add-ons &rarr; Install from repository &rarr; Stremio Hub Repository</b>.</li>
   <li><b>Video add-ons &rarr; Stremio Hub &rarr; Install</b>.</li>
@@ -36,10 +42,14 @@
 </div>
 
 <div class="box">
-<h2>Direct links</h2>
-<p>Repository: <a href="repository.stremiohub-1.0.0.zip">repository.stremiohub-1.0.0.zip</a><br>
-Add-on zip: <a href="plugin.video.stremiohub-1.0.0.zip">plugin.video.stremiohub-1.0.0.zip</a><br>
-Repository index: <a href="addons.xml">addons.xml</a></p>
+<h2>Files</h2>
+<ul>
+  <li><a href="repository.stremiohub-1.0.0.zip">repository.stremiohub-1.0.0.zip</a> &mdash; the repository (install this one first)</li>
+  <li><a href="plugin.video.stremiohub-1.0.0.zip">plugin.video.stremiohub-1.0.0.zip</a> &mdash; the add-on itself (optional direct install)</li>
+  <li><a href="addons.xml">addons.xml</a> &mdash; repository index</li>
+</ul>
+<p class="muted">When Kodi's <b>Install from zip file</b> browser lists these, choose
+<code>repository.stremiohub-1.0.0.zip</code> (not the add-on zip) the first time.</p>
 </div>
 
 <p class="muted">Base URL: <code>https://brzina1312.github.io/stremiohub-kodi/</code></p>
